@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Humanoid Robots Poster</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="tech-bg"></div>
+    <div class="poster-container">
+        <!-- Header Section -->
+        <header class="poster-header animate-slide-down">
+            <div class="title-area">
+                <h1>General Purpose Humanoid Robots</h1>
+                <h2>The Next Frontier in Embodied AI & Automation</h2>
+                <p class="authors"><strong>Team Members:</strong> Ziyuan Wu, Bingcheng Li | <strong>Unit:</strong> Unit 1 - Future by Design</p>
+            </div>
+        </header>
+
+        <!-- Main Content Grid -->
+        <div class="poster-grid">
+            
+            <!-- Column 1 -->
+            <div class="col col-1">
+                <!-- 1. Background -->
+                <section class="box background animate-fade-in delay-1" onclick="openModal('background-detail', this)">
+                    <h3>1. Background</h3>
+                    <div class="content">
+                        <p>The dream of creating machines in our own image has shifted from science fiction to engineering reality. We are transitioning from the <strong>"Dynamic Era"</strong> of research robots (like the hydraulic Atlas) to the <strong>"General Purpose Era"</strong> of mass-manufacturable, AI-driven humanoids.</p>
+                        <p>This shift is driven by the convergence of high-torque electric actuation and end-to-end neural networks.</p>
+                        <div class="highlight-box">
+                            <strong>Goal:</strong> To create a robot capable of performing any task a human can do, navigating unstructured environments alongside people.
+                        </div>
+                        <div class="img-placeholder">
+                            <!-- Convergence of Mechanics and AI -->
+                            <svg width="100%" height="120" viewBox="0 0 300 120" style="background:#f4f6f7; border-radius:4px;">
+                                <defs>
+                                    <linearGradient id="gradLeft" x1="0%" y1="0%" x2="100%" y2="0%">
+                                        <stop offset="0%" stop-color="#7f8c8d" stop-opacity="0" />
+                                        <stop offset="100%" stop-color="#7f8c8d" stop-opacity="1" />
+                                    </linearGradient>
+                                    <linearGradient id="gradRight" x1="100%" y1="0%" x2="0%" y2="0%">
+                                        <stop offset="0%" stop-color="#3498db" stop-opacity="0" />
+                                        <stop offset="100%" stop-color="#3498db" stop-opacity="1" />
+                                    </linearGradient>
+                                </defs>
+
+                                <!-- Left: Mechanics (Gears) -->
+                                <g transform="translate(40, 60)">
+                                    <circle r="25" stroke="#7f8c8d" stroke-width="2" fill="none" stroke-dasharray="4,4">
+                                        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="10s" repeatCount="indefinite" />
+                                    </circle>
+                                    <path d="M-15,-15 L15,15 M-15,15 L15,-15" stroke="#7f8c8d" stroke-width="4">
+                                         <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="3s" repeatCount="indefinite" />
+                                    </path>
+                                    <text x="0" y="45" font-size="8" text-anchor="middle" fill="#555" font-weight="bold">Mechanics</text>
+                                </g>
+
+                                <!-- Right: AI (Neural Network) -->
+                                <g transform="translate(260, 60)">
+                                    <circle r="25" stroke="#3498db" stroke-width="2" fill="none" stroke-dasharray="2,2">
+                                         <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="10s" repeatCount="indefinite" />
+                                    </circle>
+                                    <circle cx="-10" cy="-10" r="4" fill="#3498db">
+                                        <animate attributeName="opacity" values="0.2;1;0.2" dur="1s" repeatCount="indefinite" />
+                                    </circle>
+                                    <circle cx="10" cy="10" r="4" fill="#3498db">
+                                        <animate attributeName="opacity" values="0.2;1;0.2" dur="1s" begin="0.5s" repeatCount="indefinite" />
+                                    </circle>
+                                    <line x1="-10" y1="-10" x2="10" y2="10" stroke="#3498db" stroke-width="1" opacity="0.5" />
+                                    <text x="0" y="45" font-size="8" text-anchor="middle" fill="#555" font-weight="bold">Intelligence</text>
+                                </g>
+
+                                <!-- Center: The Humanoid (Convergence) -->
+                                <g transform="translate(150, 60)">
+                                    <!-- Merging Beams -->
+                                    <path d="M-80,0 L-25,0" stroke="url(#gradLeft)" stroke-width="4">
+                                        <animate attributeName="stroke-dasharray" from="0,100" to="100,0" dur="2s" repeatCount="indefinite" />
+                                    </path>
+                                    <path d="M80,0 L25,0" stroke="url(#gradRight)" stroke-width="4">
+                                        <animate attributeName="stroke-dasharray" from="0,100" to="100,0" dur="2s" repeatCount="indefinite" />
+                                    </path>
+
+                                    <!-- Core -->
+                                    <circle r="22" fill="#2c3e50">
+                                        <animate attributeName="r" values="22;24;22" dur="2s" repeatCount="indefinite" />
+                                    </circle>
+                                    <!-- Robot Head Icon -->
+                                    <rect x="-8" y="-10" width="16" height="20" rx="4" fill="white" />
+                                    <rect x="-6" y="-4" width="12" height="3" fill="#e74c3c">
+                                         <animate attributeName="width" values="0;12;0" dur="2s" repeatCount="indefinite" />
+                                    </rect>
+                                    <text x="0" y="40" font-size="10" text-anchor="middle" fill="#2c3e50" font-weight="bold">General Purpose</text>
+                                </g>
+                            </svg>
+                        </div>
+                    </div>
+                    <!-- Hidden Detail Content -->
+                    <div id="background-detail" class="detail-content" style="display:none;">
+                        <h2>1. Background</h2>
+                        <p class="speaker-a"><strong>Vision:</strong> Imagine a world where dangerous work, disaster relief, and elderly care are handled by <strong>machines in our own image</strong>.</p>
+                        <p class="speaker-a"><strong>Topic:</strong> "General Purpose Humanoid Robots: The <strong>Next Frontier</strong> in Automation."</p>
+                        <p class="speaker-a"><strong>Evolution:</strong> Transitioning from the <strong>"Dynamic Era"</strong> (Research/Atlas) &rarr; <strong>"General Purpose Era"</strong> (Mass Production/Optimus).</p>
+                        <hr>
+                        <p class="speaker-b"><strong>Key Difference:</strong> <strong>Scalability</strong>. We are designing for <strong>Mass Production</strong>, not just expensive prototypes.</p>
+                        <p class="speaker-b"><strong>The Challenge:</strong> Building a robot that looks human is easy. Building one that <strong>Moves & Thinks</strong> like a human is the <strong>Hardest Engineering Challenge</strong>.</p>
+                    </div>
+                </section>
+
+                <!-- 2. Unique Features (Part 1) -->
+                <section class="box features animate-fade-in delay-2" onclick="openModal('features-detail', this)">
+                    <h3>2. Unique Features</h3>
+                    <div class="content">
+                        <p><strong>Real-World Capabilities:</strong></p>
+                        <ul class="feature-list">
+                            <li><strong>Speed:</strong> Walking speeds up to 1.5 m/s (human average).</li>
+                            <li><strong>Payload:</strong> Carrying capacity of ~20kg (e.g., car parts).</li>
+                            <li><strong>Learning:</strong> Rapid task acquisition (e.g., making coffee in < 10 hours).</li>
+                        </ul>
+                        <div class="app-icons">
+                            <div class="icon-box">
+                                <!-- Factory: Isometric Conveyor -->
+                                <svg width="60" height="50" viewBox="0 0 100 80">
+                                    <path d="M10,40 L40,25 L90,25 L60,40 Z" fill="#95a5a6" />
+                                    <path d="M10,40 L60,40 L60,45 L10,45 Z" fill="#7f8c8d" />
+                                    <!-- Moving Box -->
+                                    <g>
+                                        <path d="M30,25 L40,20 L50,25 L40,30 Z" fill="#e67e22">
+                                            <animate attributeName="d" values="M30,25 L40,20 L50,25 L40,30 Z; M60,25 L70,20 L80,25 L70,30 Z" dur="2s" repeatCount="indefinite" />
+                                        </path>
+                                        <path d="M30,25 L40,30 L40,38 L30,33 Z" fill="#d35400">
+                                            <animate attributeName="d" values="M30,25 L40,30 L40,38 L30,33 Z; M60,25 L70,30 L70,38 L60,33 Z" dur="2s" repeatCount="indefinite" />
+                                        </path>
+                                        <path d="M50,25 L40,30 L40,38 L50,33 Z" fill="#d35400">
+                                            <animate attributeName="d" values="M50,25 L40,30 L40,38 L50,33 Z; M80,25 L70,30 L70,38 L80,33 Z" dur="2s" repeatCount="indefinite" />
+                                        </path>
+                                    </g>
+                                    <!-- Robot Arm -->
+                                    <path d="M70,10 L80,25" stroke="#2c3e50" stroke-width="3">
+                                        <animate attributeName="d" values="M70,10 L80,25; M70,10 L60,25; M70,10 L80,25" dur="2s" repeatCount="indefinite" />
+                                    </path>
+                                    <circle cx="70" cy="10" r="3" fill="#2c3e50" />
+                                </svg>
+                                <span class="text">Factory</span>
+                            </div>
+                            <div class="icon-box">
+                                <!-- Logistics: Drone Delivery -->
+                                <svg width="60" height="50" viewBox="0 0 100 80">
+                                    <!-- Drone Body -->
+                                    <rect x="35" y="30" width="30" height="5" fill="#34495e">
+                                        <animate attributeName="y" values="30;25;30" dur="1s" repeatCount="indefinite" />
+                                    </rect>
+                                    <!-- Propellers -->
+                                    <line x1="30" y1="30" x2="40" y2="30" stroke="#bdc3c7" stroke-width="2">
+                                        <animate attributeName="y1" values="30;25;30" dur="1s" repeatCount="indefinite" />
+                                        <animate attributeName="y2" values="30;25;30" dur="1s" repeatCount="indefinite" />
+                                        <animate attributeName="stroke-width" values="2;1;2" dur="0.1s" repeatCount="indefinite" />
+                                    </line>
+                                    <line x1="60" y1="30" x2="70" y2="30" stroke="#bdc3c7" stroke-width="2">
+                                        <animate attributeName="y1" values="30;25;30" dur="1s" repeatCount="indefinite" />
+                                        <animate attributeName="y2" values="30;25;30" dur="1s" repeatCount="indefinite" />
+                                        <animate attributeName="stroke-width" values="2;1;2" dur="0.1s" repeatCount="indefinite" />
+                                    </line>
+                                    <!-- Package -->
+                                    <rect x="42" y="35" width="16" height="10" fill="#f1c40f">
+                                        <animate attributeName="y" values="35;30;35" dur="1s" repeatCount="indefinite" />
+                                    </rect>
+                                </svg>
+                                <span class="text">Logistics</span>
+                            </div>
+                            <div class="icon-box">
+                                <!-- Home: Pouring Coffee -->
+                                <svg width="60" height="50" viewBox="0 0 100 80">
+                                    <!-- Cup -->
+                                    <path d="M40,50 L40,70 Q40,75 45,75 L55,75 Q60,75 60,70 L60,50 Z" fill="#ecf0f1" stroke="#bdc3c7" stroke-width="1" />
+                                    <path d="M60,55 Q65,55 65,60 Q65,65 60,65" fill="none" stroke="#bdc3c7" stroke-width="2" />
+                                    <!-- Steam -->
+                                    <path d="M45,45 Q50,40 45,35" fill="none" stroke="#bdc3c7" stroke-width="1" opacity="0">
+                                        <animate attributeName="d" values="M45,45 Q50,40 45,35; M45,40 Q40,35 45,30" dur="2s" repeatCount="indefinite" />
+                                        <animate attributeName="opacity" values="0;1;0" dur="2s" repeatCount="indefinite" />
+                                    </path>
+                                    <!-- Pouring Liquid -->
+                                    <line x1="50" y1="10" x2="50" y2="60" stroke="#6d4c41" stroke-width="3" stroke-dasharray="5,2">
+                                        <animate attributeName="stroke-dashoffset" from="0" to="10" dur="0.5s" repeatCount="indefinite" />
+                                    </line>
+                                </svg>
+                                <span class="text">Home</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Hidden Detail Content -->
+                    <div id="features-detail" class="detail-content" style="display:none;">
+                        <h2>2. Unique Features</h2>
+                        <p class="speaker-a"><strong>Comparison:</strong> Look at <strong>Tesla Optimus</strong> and <strong>Figure 01</strong>.</p>
+                        <p class="speaker-a"><strong>Learning Capability:</strong> Figure 01 learned to <strong>make coffee</strong> by watching a human in <strong>< 10 hours</strong>.</p>
+                        <p class="speaker-a"><strong>Real-World Testing:</strong> Tesla's Optimus is already <strong>sorting battery cells</strong> autonomously in factories.</p>
+                        <hr>
+                        <p class="speaker-b"><strong>Viable Workers (Data):</strong></p>
+                        <ul class="speaker-b">
+                            <li><strong>Payload:</strong> ~20kg (Car parts).</li>
+                            <li><strong>Speed:</strong> 1.5 m/s (Human walking speed).</li>
+                            <li><strong>Endurance:</strong> Multi-hour operation.</li>
+                        </ul>
+                        <p class="speaker-b"><strong>Conclusion:</strong> They are no longer toys; they are <strong>Viable Workers</strong>.</p>
+                    </div>
+                </section>
+            </div>
+
+            <!-- Column 2 -->
+            <div class="col col-2">
+                <!-- 2. Unique Features (Part 2 - Comparison) -->
+                <section class="box comparison animate-fade-in delay-3" onclick="openModal('features-detail', this)">
+                    <h3>2. Unique Features (Comparison)</h3>
+                    <div class="content">
+                        <p>How our focus compares to the state-of-the-art:</p>
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Feature</th>
+                                    <th>Tesla Optimus</th>
+                                    <th>Boston Dynamics</th>
+                                    <th>Figure 01</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong>Actuation</strong></td>
+                                    <td>Custom Electric</td>
+                                    <td>Electric (New)</td>
+                                    <td>Electric</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Hands</strong></td>
+                                    <td>11 DoF, Tactile</td>
+                                    <td>High Strength</td>
+                                    <td>Human-scale</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>AI Core</strong></td>
+                                    <td>End-to-End NN</td>
+                                    <td>MPC + AI</td>
+                                    <td>OpenAI VLA</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                        <!-- Animated Comparison Bars -->
+                        <div style="margin-top:10px;">
+                            <div style="font-size:0.8em; margin-bottom:2px;"><strong>Mass Manufacturability</strong></div>
+                            <div style="width:100%; background:#eee; height:8px; border-radius:4px;">
+                                <div style="width:0; height:100%; background:#2ecc71; border-radius:4px; animation: fillBar1 2s ease-out forwards;"></div>
+                            </div>
+                            <div style="font-size:0.8em; margin:5px 0 2px;"><strong>Cost Efficiency</strong></div>
+                            <div style="width:100%; background:#eee; height:8px; border-radius:4px;">
+                                <div style="width:0; height:100%; background:#3498db; border-radius:4px; animation: fillBar2 2s ease-out forwards 0.5s;"></div>
+                            </div>
+                            <style>
+                                @keyframes fillBar1 { to { width: 95%; } }
+                                @keyframes fillBar2 { to { width: 85%; } }
+                            </style>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- 3. Key Engineering Challenges -->
+                <section class="box challenges animate-fade-in delay-4" onclick="openModal('challenges-detail', this)">
+                    <h3>3. Key Engineering Challenges</h3>
+                    <div class="content">
+                        <ul>
+                            <li>
+                                <strong>Bipedal Balance:</strong> The "Inverted Pendulum" problem. Maintaining stability on uneven terrain using Model Predictive Control (MPC).
+                            </li>
+                            <li>
+                                <strong>Power Density:</strong> Replacing hydraulics with Quasi-Direct Drive electric motors for >4h runtime.
+                            </li>
+                            <li>
+                                <strong>Dexterous Manipulation:</strong> Replicating the human hand's ~27 DoF.
+                            </li>
+                        </ul>
+                        <div class="chart-container">
+                            <h4>Actuator Efficiency</h4>
+                            <!-- Complex Motor Animation -->
+                            <svg width="100%" height="120" viewBox="0 0 200 120">
+                                <!-- Stator -->
+                                <circle cx="60" cy="60" r="40" stroke="#34495e" stroke-width="8" fill="none" stroke-dasharray="10,5" />
+                                <!-- Rotor -->
+                                <g transform="translate(60,60)">
+                                    <circle r="25" fill="#bdc3c7" stroke="#7f8c8d" stroke-width="2" />
+                                    <rect x="-5" y="-25" width="10" height="50" fill="#e74c3c">
+                                        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="2s" repeatCount="indefinite" />
+                                    </rect>
+                                    <circle r="5" fill="#2c3e50" />
+                                </g>
+                                <!-- Magnetic Fields -->
+                                <circle cx="60" cy="60" r="50" stroke="#f1c40f" stroke-width="1" fill="none" opacity="0">
+                                    <animate attributeName="r" values="40;55" dur="1s" repeatCount="indefinite" />
+                                    <animate attributeName="opacity" values="0.8;0" dur="1s" repeatCount="indefinite" />
+                                </circle>
+                                
+                                <!-- Graph Lines -->
+                                <polyline points="120,100 140,80 160,90 180,40" fill="none" stroke="#2ecc71" stroke-width="2">
+                                    <animate attributeName="stroke-dasharray" from="0,100" to="100,0" dur="2s" fill="freeze" />
+                                </polyline>
+                                <text x="150" y="110" font-size="10" fill="#555">Torque/Weight</text>
+                            </svg>
+                        </div>
+                    </div>
+                    <!-- Hidden Detail Content -->
+                    <div id="challenges-detail" class="detail-content" style="display:none;">
+                        <h2>3. Key Engineering Challenges</h2>
+                        <p class="speaker-a"><strong>The Big Three:</strong> We face three massive engineering hurdles.</p>
+                        <hr>
+                        <ul class="speaker-b">
+                            <li><strong>1. Balance (The "Inverted Pendulum"):</strong>
+                                <br>Like balancing a broom on your hand. Requires constant micro-adjustments.</li>
+                            <li><strong>2. Power (The "Energy Wall"):</strong>
+                                <br>Hydraulics are too messy. Electric motors need to last <strong>>4 hours</strong>.</li>
+                            <li><strong>3. Hands (The "Dexterity Gap"):</strong>
+                                <br>Human hand = <strong>27 Degrees of Freedom</strong>. Replicating this is incredibly hard.</li>
+                        </ul>
+                    </div>
+                </section>
+            </div>
+
+            <!-- Column 3 -->
+            <div class="col col-3">
+                <!-- 4. The Novel Approach and Solutions -->
+                <section class="box solutions animate-fade-in delay-5" onclick="openModal('solutions-detail', this)">
+                    <h3>4. The Novel Approach & Solutions</h3>
+                    <div class="content">
+                        <div class="solution-item">
+                            <h4>Sim-to-Real Reinforcement Learning</h4>
+                            <p>Training in physics simulations (NVIDIA Isaac Sim) with <strong>Domain Randomization</strong> to transfer policies to the real world.</p>
+                        </div>
+                        <div class="solution-item">
+                            <h4>End-to-End AI (VLA Models)</h4>
+                            <p>Vision-Language-Action models process visual input to directly output actuator commands.</p>
+                        </div>
+                        
+                        <div class="diagram-placeholder">
+                            <!-- Complex Neural Net Visualization -->
+                            <svg class="neural-net-svg" width="100%" height="120" viewBox="0 0 300 120">
+                                <defs>
+                                    <filter id="glow-nn">
+                                        <feGaussianBlur stdDeviation="2" result="coloredBlur"/>
+                                        <feMerge>
+                                            <feMergeNode in="coloredBlur"/>
+                                            <feMergeNode in="SourceGraphic"/>
+                                        </feMerge>
+                                    </filter>
+                                </defs>
+                                
+                                <!-- Background Grid -->
+                                <pattern id="grid" width="10" height="10" patternUnits="userSpaceOnUse">
+                                    <path d="M 10 0 L 0 0 0 10" fill="none" stroke="#eee" stroke-width="0.5"/>
+                                </pattern>
+                                <rect width="100%" height="100%" fill="url(#grid)" opacity="0.5" />
+
+                                <!-- Layers -->
+                                <g transform="translate(20,0)">
+                                    <!-- Input Layer -->
+                                    <g id="input-layer">
+                                        <circle cx="30" cy="30" r="5" fill="#3498db" />
+                                        <circle cx="30" cy="60" r="5" fill="#3498db" />
+                                        <circle cx="30" cy="90" r="5" fill="#3498db" />
+                                        <text x="30" y="110" font-size="8" text-anchor="middle" fill="#555">Vision</text>
+                                    </g>
+
+                                    <!-- Hidden Layers (Dense) -->
+                                    <g id="hidden-layers">
+                                        <!-- Layer 1 -->
+                                        <circle cx="100" cy="20" r="4" fill="#95a5a6" />
+                                        <circle cx="100" cy="40" r="4" fill="#95a5a6" />
+                                        <circle cx="100" cy="60" r="4" fill="#95a5a6" />
+                                        <circle cx="100" cy="80" r="4" fill="#95a5a6" />
+                                        <circle cx="100" cy="100" r="4" fill="#95a5a6" />
+                                        
+                                        <!-- Layer 2 -->
+                                        <circle cx="170" cy="30" r="4" fill="#95a5a6" />
+                                        <circle cx="170" cy="60" r="4" fill="#95a5a6" />
+                                        <circle cx="170" cy="90" r="4" fill="#95a5a6" />
+                                    </g>
+
+                                    <!-- Output Layer -->
+                                    <g id="output-layer">
+                                        <circle cx="240" cy="45" r="6" fill="#e74c3c" filter="url(#glow-nn)" />
+                                        <circle cx="240" cy="75" r="6" fill="#e74c3c" filter="url(#glow-nn)" />
+                                        <text x="240" y="110" font-size="8" text-anchor="middle" fill="#555">Action</text>
+                                    </g>
+
+                                    <!-- Synapses (Animated) -->
+                                    <g stroke="#bdc3c7" stroke-width="0.5" opacity="0.5">
+                                        <!-- Input to Hidden 1 -->
+                                        <line x1="30" y1="30" x2="100" y2="20" />
+                                        <line x1="30" y1="30" x2="100" y2="40" />
+                                        <line x1="30" y1="60" x2="100" y2="60" />
+                                        <line x1="30" y1="90" x2="100" y2="80" />
+                                        <line x1="30" y1="90" x2="100" y2="100" />
+                                        <!-- Hidden 1 to Hidden 2 -->
+                                        <line x1="100" y1="20" x2="170" y2="30" />
+                                        <line x1="100" y1="60" x2="170" y2="60" />
+                                        <line x1="100" y1="100" x2="170" y2="90" />
+                                        <!-- Hidden 2 to Output -->
+                                        <line x1="170" y1="30" x2="240" y2="45" />
+                                        <line x1="170" y1="90" x2="240" y2="75" />
+                                    </g>
+
+                                    <!-- Firing Neurons Animation -->
+                                    <circle r="3" fill="#f1c40f">
+                                        <animateMotion path="M30,30 L100,40 L170,60 L240,45" dur="1.5s" repeatCount="indefinite" />
+                                    </circle>
+                                    <circle r="3" fill="#f1c40f">
+                                        <animateMotion path="M30,90 L100,80 L170,60 L240,75" dur="1.5s" begin="0.5s" repeatCount="indefinite" />
+                                    </circle>
+                                    
+                                    <!-- Backpropagation (Learning) -->
+                                    <circle r="2" fill="#2ecc71" opacity="0.8">
+                                        <animateMotion path="M240,45 L170,30 L100,20 L30,30" dur="2s" begin="1s" repeatCount="indefinite" />
+                                    </circle>
+                                </g>
+                            </svg>
+                            <p class="caption">Fig 1. End-to-End Visuomotor Policy</p>
+                        </div>
+                    </div>
+                    <!-- Hidden Detail Content -->
+                    <div id="solutions-detail" class="detail-content" style="display:none;">
+                        <h2>4. The Novel Approach & Solutions</h2>
+                        <p class="speaker-a"><strong>The Fix:</strong> We need a <strong>Paradigm Shift</strong> in how we build and control robots.</p>
+                        <hr>
+                        <p class="speaker-b"><strong>Hardware & Software Solutions:</strong></p>
+                        <ul class="speaker-b">
+                            <li><strong>1. Electric Actuation:</strong> Custom "Pancake Motors". High torque, silent, and precise.</li>
+                            <li><strong>2. Sim-to-Real Learning:</strong> Train in the <strong>Matrix</strong> (NVIDIA Isaac Sim), then download to the robot.</li>
+                            <li><strong>3. End-to-End AI:</strong> <strong>Eyes &rarr; Brain &rarr; Hands</strong>. No manual coding. The AI sees and acts directly.</li>
+                        </ul>
+                    </div>
+                </section>
+
+                <section class="box references animate-fade-in delay-6" onclick="openModal('ethics-detail', this)">
+                    <h3>References & Ethics</h3>
+                    <div class="content">
+                        <p><strong>Ethics:</strong> Addressing labor displacement (UBI) and safety (Impedance Control).</p>
+                        <ol>
+                            <li>Katz, B. et al. (2019). "Mini Cheetah". <em>ICRA</em>.</li>
+                            <li>Tesla AI Team (2024). "Optimus Gen 2".</li>
+                            <li>Ahn, M. et al. (2022). "SayCan". <em>Google Research</em>.</li>
+                        </ol>
+                    </div>
+                    <!-- Hidden Detail Content -->
+                    <div id="ethics-detail" class="detail-content" style="display:none;">
+                        <h2>5. Ethics & Conclusion</h2>
+                        <p class="speaker-a"><strong>The Elephant in the Room:</strong></p>
+                        <ul class="speaker-a">
+                            <li><strong>Jobs:</strong> Will they replace us? We might need <strong>Universal Basic Income (UBI)</strong>.</li>
+                            <li><strong>Safety:</strong> Robots must be "soft" (Impedance Control) so they don't hurt humans.</li>
+                        </ul>
+                        <hr>
+                        <p class="speaker-b"><strong>Final Thought:</strong></p>
+                        <p class="speaker-b">This is the convergence of <strong>Mechanics</strong> and <strong>AI</strong>.</p>
+                        <p class="speaker-b">We are stepping into a new era of <strong>Autonomous Embodied Agents</strong>.</p>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Overlay -->
+    <div id="modal-overlay" class="modal-overlay" onclick="closeModal()">
+        <div class="modal-content" onclick="event.stopPropagation()">
+            <span class="close-btn" onclick="closeModal()">&times;</span>
+            <div id="modal-body">
+                <!-- Content injected via JS -->
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function openModal(detailId, element) {
+            // Get the preview content (what was clicked)
+            // We clone it so we don't move the original
+            const previewContent = element.querySelector('.content').cloneNode(true);
+            
+            // Get the detail content (hidden)
+            const detailContentHTML = document.getElementById(detailId).innerHTML;
+
+            // Construct the split view
+            const modalBody = document.getElementById('modal-body');
+            modalBody.innerHTML = ''; // Clear previous
+
+            // Left Side: Preview
+            const leftDiv = document.createElement('div');
+            leftDiv.className = 'modal-left';
+            // Add the title from the clicked box
+            const title = element.querySelector('h3').innerText;
+            const titleEl = document.createElement('h3');
+            titleEl.innerText = title;
+            titleEl.style.marginBottom = '20px';
+            titleEl.style.color = 'var(--primary-color)';
+            leftDiv.appendChild(titleEl);
+            leftDiv.appendChild(previewContent);
+
+            // Right Side: Detail
+            const rightDiv = document.createElement('div');
+            rightDiv.className = 'modal-right';
+            rightDiv.innerHTML = detailContentHTML;
+
+            modalBody.appendChild(leftDiv);
+            modalBody.appendChild(rightDiv);
+
+            document.getElementById('modal-overlay').classList.add('active');
+        }
+
+        function closeModal() {
+            document.getElementById('modal-overlay').classList.remove('active');
+        }
+    </script>
+</body>
+</html>
